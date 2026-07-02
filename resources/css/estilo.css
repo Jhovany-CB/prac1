@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+    
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    background-color: aqua;
+    height: 60px;
+    
+}
+
+/* Contenedor principal que alinea las 3 columnas de lado */
+.contenedor-flexible {
+    display: flex;
+    margin-top: 80px;
+    /* Espacio para el nav fijo */
+    min-height: 500px;
+}
+
+.izquierda {
+    background-color: bisque;
+    width: 20%;
+    padding: 10px;
+    /* Espaciado interno */
+}
+
+.centro {
+    background-color: chartreuse;
+    width: 60%;
+    padding: 20px;
+    /* Aquí no usamos display: flex, para que los artículos se apilen */
+}
+
+.articulo {
+    background-color: rgba(212, 104, 104, 0.5);
+    /* Fondo semitransparente para resaltar */
+    padding: 20px;
+    margin-bottom: 10px;
+    /* Separa un artículo del otro */
+    border: 5px solid #ccc;
+}
+
+.derecha {
+    background-color: rgb(177, 119, 48);
+    width: 20%;
+    padding: 20px;
+    
+    
+    /* Apila verticalmente los bloques de noticia */
+}
+
+.noticia-bloque {
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 25px;
+    margin-bottom: 20px;
+    /* Separa una noticia de la otra */
+    border: 1px solid #ccc;
+
+    min-height: 200px;
+    /* Altura mínima  */
+}
+
+.foot {
+    background-color: blueviolet;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    clear: both;
+}
+
+/* Estilos del logo y texto (sin cambios) */
+.logo {
+    width: 40px;
+    vertical-align: middle;
+}
+
+.txt {
+    font-size: 20px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
